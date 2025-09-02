@@ -31,7 +31,7 @@
 
 ## Modelo Lógico
 ### Modelo de Entidade Relacional (MER)
-<img src="Modelo-logico-mer.png">
+<img src="modelo-logico-mer.png">
 
 
 ## Modelo Físico do banco de dados
